@@ -22,6 +22,7 @@ Add on top of the current tags the patch filtering the buggy Sherpa VV events (r
     ./submit.py mc  -t n0135b --met Default -f Sherpa_VV_buggy.txt --nickname gerbaudo
 
 ### Take 1
+Submit the following jobs. The others were submitted by Steve, IIRC
     ./submit.py susy  -t n0135 --met Default -f p1328/simplifiedModel_wC_slep.txt --nickname gerbaudo
     ./submit.py susy  -t n0135 --met Default -f p1328/simplifiedModel_wC_slep.txt --nickname gerbaudo
     ./submit.py susy  -t n0135 --met Default -f p1328/DirectLightSlepton.txt --nickname gerbaudo
