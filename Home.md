@@ -1,1 +1,0 @@
-Welcome to the susynt-prod-log wiki!
