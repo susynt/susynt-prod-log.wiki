@@ -1,4 +1,27 @@
 * General description
+
 * Productions 2013
 ** n0135
+
+*** n0135d
+    The m_{ll} value was only computed for the low mass samples (=IsAlpgenLowMass=).
+    Now fill this leaf for all =IsAlpgenPythiaZll= ( [https://svnweb.cern.ch/trac/atlasphys/changeset/76302/Physics/SUSY/Analyses/WeakProduction/MultiLep/trunk/MultiLep/TruthTools.h][changeset])
+    : ./submit.py susy  -t n0135d --met Default -f AlpgenPythia_V.txt -p P2011C_Z --nickname gerbaudo
+*** n0135c
+    Implement =IsSherpaZll=, =MllForSherpa= within
+    [https://svnweb.cern.ch/trac/atlasphys/changeset/76055/Physics/SUSY/Analyses/WeakProduction/MultiLep/trunk/MultiLep/TruthTools.h][MultiLep/TruthTools]
+    : ./submit.py susy -t n0135c --met Default -f AlpgenPythia_V.txt -p P2011C_Z --nickname gerbaudo
+    : ./submit.py susy -t n0135c --met Default -f Sherpa_V.txt -p Sherpa_CT10_Z --nickname gerbaudo
+./submit.py mc  -t n0135c --met Default -f Sherpa_VV_buggy_126892.txt --nickname gerbaudo
+
+*** n0135b
+    Add on top of the current tags the patch filtering the buggy Sherpa VV events (radiative b)
+    : ./submit.py mc  -t n0135b --met Default -f Sherpa_VV_buggy.txt --nickname gerbaudo
+*** Take 1
+    : ./submit.py susy  -t n0135 --met Default -f p1328/simplifiedModel_wC_slep.txt --nickname gerbaudo
+    : ./submit.py susy  -t n0135 --met Default -f p1328/simplifiedModel_wC_slep.txt --nickname gerbaudo
+    : ./submit.py susy  -t n0135 --met Default -f p1328/DirectLightSlepton.txt --nickname gerbaudo
+    : ./submit.py mc  -t n0135 --met Default  --nickname gerbaudo -f p1328/Pythia8_H125.txt p1328/PowhegPythia8_VV.txt 
+    : ./submit.py mc  -t n0135 --met Default -f p1328/ttbar_syst.txt --nickname gerbaudo
+
 ** n0127
