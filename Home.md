@@ -1,5 +1,11 @@
 # General description
 
+Todo:
+- split intro page into one page per production
+- add summary table
+- in the per-production page, add link to dash-db monitoring
+- commit to repo file with counts, so that we get diffs for free
+
 # Productions 2013
 ## n0135
 
