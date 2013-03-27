@@ -9,6 +9,14 @@ Todo:
 # Productions 2013
 ## n0135
 
+### n0135e
+Re-run Alpgen Z samples with the patch below (on top of n0135d):
+
+    HforToolD3PD::ALL); // DEFAULT);
+From ~/workarea/SusyNt/subm_n0135c; monitor link [monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=25&activemenu=1&pattern=user.gerbaudo.mc12*n0135e/&task=&from=&till=&timerange=lastDay)
+
+    ./submit.py mc  -t n0135e --met Default -f AlpgenPythia_V.txt -p P2011C_Z --nickname gerbaud
+
 ### n0135d
 The m_{ll} value was only computed for the low mass samples `IsAlpgenLowMass`.
 Now fill this leaf for all `IsAlpgenPythiaZll` [changeset](https://svnweb.cern.ch/trac/atlasphys/changeset/76302/Physics/SUSY/Analyses/WeakProduction/MultiLep/trunk/MultiLep/TruthTools.h)
