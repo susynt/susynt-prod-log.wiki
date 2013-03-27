@@ -13,7 +13,7 @@ Todo:
 Re-run Alpgen Z samples with the patch below (on top of n0135d):
 
     HforToolD3PD::ALL); // DEFAULT);
-From ~/workarea/SusyNt/subm_n0135c; [monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=25&activemenu=1&pattern=user.gerbaudo.mc12*n0135e/&task=&from=&till=&timerange=lastDay) Done, and copied to tier3 (move n1035d to `mc12_n0135_tmp`)
+From ~/workarea/SusyNt/subm_n0135c; [monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=25&activemenu=1&pattern=user.gerbaudo.mc12*n0135e/&task=&from=&till=&timerange=lastDay) Done, and copied to tier3 (archived obsolete `mv $(ls | grep n0135d| grep Alp) ../mc12_n0135_tmp/`)
 
     ./submit.py mc  -t n0135e --met Default -f AlpgenPythia_V.txt -p P2011C_Z --nickname gerbaud
 
