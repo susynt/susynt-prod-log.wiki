@@ -16,6 +16,7 @@ From `workarea/SusyNt/subm_n0135c`
 - update and commit Jimmy_gg2VV.txt [changeset](https://svnweb.cern.ch/trac/atlasinst/changeset/321153/Institutes/UCIrvine/SUSYAnalysis/SusyCommon/trunk/grid/Jimmy_gg2VV.txt)
 - `./create_tarball.sh`
 - `./submit.py mc -t n0135 --met Default -f Jimmy_gg2VV.txt -p gg2wwJimmy  --nickname gerbaudo`
+
 ### n0135e
 Re-run Alpgen Z samples with the patch below (on top of n0135d):
 
