@@ -18,6 +18,8 @@ From `workarea/SusyNt/subm_n0135c`
 - `./create_tarball.sh`
 - `./submit.py mc -t n0135 --met Default -f Jimmy_gg2VV.txt -p gg2wwJimmy  --nickname gerbaudo`
 
+Jobs running, [monitorin link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=25&activemenu=1&pattern=user.gerbaudo.mc12*gg2wwJimmy*n0135/&task=&from=&till=&timerange=lastWeek)
+
 ### n0135e
 Re-run Alpgen Z samples with the patch below (on top of n0135d):
 
