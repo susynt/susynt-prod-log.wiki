@@ -9,6 +9,13 @@ Todo:
 # Productions 2013
 ## n0135
 
+### n0135 gg2WW
+From `workarea/SusyNt/prod_n0135c`
+- update `susy_crosssections_8TeV.txt` picking up [this changeset](https://svnweb.cern.ch/trac/atlasoff/changeset/542955/PhysicsAnalysis/SUSYPhys/SUSYTools/trunk/data/susy_crosssections_8TeV.txt)
+From `workarea/SusyNt/subm_n0135c`
+- update and commit Jimmy_gg2VV.txt [changeset](https://svnweb.cern.ch/trac/atlasinst/changeset/321153/Institutes/UCIrvine/SUSYAnalysis/SusyCommon/trunk/grid/Jimmy_gg2VV.txt)
+- `./create_tarball.sh`
+- `./submit.py mc -t n0135 --met Default -f Jimmy_gg2VV.txt -p gg2wwJimmy  --nickname gerbaudo`
 ### n0135e
 Re-run Alpgen Z samples with the patch below (on top of n0135d):
 
