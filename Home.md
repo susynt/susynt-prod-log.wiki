@@ -7,6 +7,20 @@ Todo:
 - commit to repo file with counts, so that we get diffs for free
 
 # Productions 2013
+
+## n0138
+
+### n0138a
+
+From `workarea/SusyNt/subm_n0138`: update `LeptonTruthTools-00-01-04`
+(was `01-03`). Change `HforToolD3PD::ALL); // DEFAULT);` (should we
+make a tag?)
+
+    ./submit.py mc -t n0138a --met Default -f Jimmy_gg2VV.txt  -p gg2ww --nickname gerbaudo
+
+Jobs running, [monitoring
+link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=25&activemenu=1&pattern=user.gerbaudo.mc12*n0138a/&task=&from=&till=&timerange=lastWeek)
+
 ## n0135
 
 ### n0135 gg2WW
