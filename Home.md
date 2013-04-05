@@ -21,8 +21,9 @@ make a tag?)
 Jobs running, [monitoring
 link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=25&activemenu=1&pattern=user.gerbaudo.mc12*n0138a/&task=&from=&till=&timerange=lastWeek)
 
-Then, from the same area, switch to `SusyCommon-00-00-67-01`, add
-`--saveTruth --filterOff` in `submit.py` (not sure we want to have
+Then, from the same area, switch to `SusyCommon-00-00-67-01` [diff
+link](https://svnweb.cern.ch/trac/atlasinst/changeset?new=%40Institutes%2FUCIrvine%2FSUSYAnalysis%2FSusyCommon%2Ftags%2FSusyCommon-00-00-67-01&old=%40Institutes%2FUCIrvine%2FSUSYAnalysis%2FSusyCommon%2Ftags%2FSusyCommon-00-00-67),
+add `--saveTruth --filterOff` in `submit.py` (not sure we want to have
 these by default, ask Steve) and submit (most of) the signal samples
 
     ./submit.py susy -t n0138a --met Default --nickname gerbaudo -f p1328/simplifiedModel_wC_slep.txt p1328/DirectLightSlepton.txt p1328/simplifiedModel_wC_noslep.txt
