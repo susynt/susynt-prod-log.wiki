@@ -8,6 +8,16 @@ Todo:
 
 # Productions 2013
 
+## n0139
+
+From `workarea/SusyNt/subm_n0138`: add `--saveTruth --filterOff` in `submit.py`
+
+    ./submit.py susy -t n0139 --met Default --nickname gerbaudo -f p1328/simplifiedModel_wC_slep.txt
+    ./submit.py susy -t n0139 --met Default --nickname gerbaudo -f p1328/DirectLightSlepton.txt
+    ./submit.py susy -t n0139 --met Default --nickname gerbaudo -f p1328/simplifiedModel_wC_noslep.txt
+Jobs running, [monitoring
+link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=25&activemenu=1&pattern=user.gerbaudo.mc12*n0139/&task=&from=&till=&timerange=lastWeek)
+
 ## n0138
 
 ### n0138a
@@ -32,7 +42,10 @@ these by default, ask Steve) and submit (most of) the signal samples
 
 Jobs running, [monitoring
 link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=25&activemenu=1&pattern=user.gerbaudo.mc12*n0138a/&task=&from=&till=&timerange=lastWeek)
-Still to do the slepton grid extension (waiting for xsec values).
+Slepton grid extension without xsec values.
+
+Most of `n0138a` available at the tier3, will not bother fixing
+everything since we will move on to `n0139`.
 
 ## n0135
 
