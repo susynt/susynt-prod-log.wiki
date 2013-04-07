@@ -3,8 +3,8 @@
 Todo:
 - split intro page into one page per production
 - add summary table
-- in the per-production page, add link to dash-db monitoring
-- commit to repo file with counts, so that we get diffs for free
+- in the per-production page, add link to dash-db monitoring [done]
+- commit to repo file with counts, so that we get diffs for free [done]
 
 # Productions 2013
 
