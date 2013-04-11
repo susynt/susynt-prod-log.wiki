@@ -10,6 +10,15 @@ Todo:
 
 ## n0139
 
+### n0139a
+
+Fix a bunch of signals `176565,144922,175432,177438,166617` that are
+broken (beside the ones that were processed manually since they are
+unavailable). Jobs running [monitoring
+link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*n0139a/&task=&from=&till=&timerange=lastWeek)
+
+### n0139 signals
+
 From `workarea/SusyNt/subm_n0138`: add `--saveTruth --filterOff` in `submit.py`
 
     ./submit.py susy -t n0139 --met Default --nickname gerbaudo -f p1328/simplifiedModel_wC_slep.txt
