@@ -45,7 +45,9 @@ link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerba
 Slepton grid extension without xsec values.
 
 Most of `n0138a` available at the tier3, will not bother fixing
-everything since we will move on to `n0139`.
+everything since we will move on to `n0139`. Link to [counts commit
+for
+signal](https://github.com/davidegerbaudo/susynt-prod-log/commit/542fad494a2f7dd40e68c31da94b37dc76f96e51)
 
 ## n0135
 
