@@ -16,10 +16,7 @@ Fix a bunch of signals `176565,144922,175432,177438,166617` that are
 broken (beside the ones that were processed manually since they are
 unavailable). Jobs done [monitoring
 link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*n0139a/&task=&from=&till=&timerange=lastWeek)
-and copied diff counts
-davidegerbaudo/susynt-prod-log@4e776366934c82223b7aa98a15ee2db40a2871f3
-
-davidegerbaudo/susynt-prod-log@4e776366934c82223b7aa98a15ee2db40a2871f3
+and copied [diff counts](https://github.com/davidegerbaudo/susynt-prod-log/commit/4e776366934c82223b7aa98a15ee2db40a2871f3)
 
 ### n0139 signals
 
