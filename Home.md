@@ -28,6 +28,8 @@ From `workarea/SusyNt/subm_n0138`: add `--saveTruth --filterOff` in `submit.py`
     ./submit.py susy -t n0139 --met Default --nickname gerbaudo -f p1328/simplifiedModel_wC_slep.txt
     ./submit.py susy -t n0139 --met Default --nickname gerbaudo -f p1328/DirectLightSlepton.txt
     ./submit.py susy -t n0139 --met Default --nickname gerbaudo -f p1328/simplifiedModel_wC_noslep.txt
+    ./submit.py susy -t n0139 --met Default --nickname gerbaudo -f p1328/simplifiedModel_wA_slep.txt
+    ./submit.py susy -t n0139 --met Default --nickname gerbaudo -f p1328/simplifiedModel_wA_WZ.txt
 Jobs running, [monitoring
 link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=25&activemenu=1&pattern=user.gerbaudo.mc12*n0139/&task=&from=&till=&timerange=lastWeek)
 
