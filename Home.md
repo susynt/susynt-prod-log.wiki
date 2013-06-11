@@ -8,6 +8,21 @@ Todo:
 
 # Productions 2013
 
+## n0143
+
+### n0143 signals
+
+From `workarea/SusyNt/subm_n0143`:
+
+    ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -f p1328/simplifiedModel_wC_slep.txt
+    ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -f p1328/DirectLightSlepton.txt
+    ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -f p1328/simplifiedModel_wC_noslep.txt
+    ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -f p1328/simplifiedModel_wA_slep.txt
+    ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -f p1328/simplifiedModel_wA_WZ.txt
+
+Jobs running, [monitoring
+link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*n0143/&task=&from=&till=&timerange=lastWeek)
+
 ## n0142
 
 ### n0142 signals
