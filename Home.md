@@ -19,7 +19,7 @@ From `workarea/SusyNt/subm_n0143`:
     ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -f p1328/simplifiedModel_wC_noslep.txt
     ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -f p1328/simplifiedModel_wA_slep.txt
     ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -f p1328/simplifiedModel_wA_WZ.txt
-
+Cross section for `wA_WH` updated; see email from Serhan on Jun10
 Jobs running, [monitoring
 link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*n0143/&task=&from=&till=&timerange=lastWeek)
 
@@ -35,8 +35,8 @@ From `workarea/SusyNt/subm_n0142`:
     ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -f p1328/simplifiedModel_wA_slep.txt
     ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -f p1328/simplifiedModel_wA_WZ.txt
 
-Jobs running, [monitoring
-link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*n0142/&task=&from=&till=&timerange=lastWeek)
+Jobs done, [monitoring
+link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*n0142/&task=&from=&till=&timerange=lastWeek) and copied to tier3.
 
 ## n0140
 
