@@ -26,6 +26,7 @@ Jobs running, [monitoring
 link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc*n0144/&task=&from=&till=&timerange=lastWeek)
 
 ### n0144 signals
+    ./submit.py susy --contTau --nickname gerbaudo --saveTruth --filterOff -f p1512/DirectLightSlepton.txt
 
 ## n0143
 
