@@ -10,6 +10,10 @@ Todo:
 
 ## n0144
 
+
+Up-to-date comparisons
+[n0142 vs. n0144](https://github.com/davidegerbaudo/susynt-prod-log/compare/n0142...n0144) and
+[n0143 vs. n0144](https://github.com/davidegerbaudo/susynt-prod-log/compare/n0143...n0144)
 From `workarea/SusyNt/subm_n0144`:
 
 ### n0144 data
@@ -27,6 +31,7 @@ link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerba
 
 ### n0144 signals
     ./submit.py susy --contTau --nickname gerbaudo --saveTruth --filterOff -f p1512/DirectLightSlepton.txt
+
 
 ## n0143
 
