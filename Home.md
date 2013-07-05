@@ -54,8 +54,7 @@ a handful of missing samples that Matt needs:
 Jobs done, [monitoring
 link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc*n0143/&task=&from=&till=&timerange=lastWeek). Copied
 to tier3
-[[https://github.com/davidegerbaudo/susynt-prod-log/compare/n0142...n0143][count
-comparison n0142 vs. n0143]]
+[[https://github.com/davidegerbaudo/susynt-prod-log/compare/n0142...n0143][count comparison n0142 vs. n0143]]
 
 ## n0142
 
