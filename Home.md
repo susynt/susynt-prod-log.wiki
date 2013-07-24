@@ -17,8 +17,8 @@ From `workarea/SusyNt/subm_n0145`:
 Fix the missing `cut++` for the susy propagator counter.
 
     ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -t n0145a -f p1512/simplifiedModel_wC_slep.txt
-Jobs running, [monitoring
-link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*p1512*n0145a/&task=&from=&till=&timerange=lastWeek)
+Jobs done, [monitoring
+link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*p1512*n0145a/&task=&from=&till=&timerange=lastWeek). Copied to tier3 (and removed buggy ones).
 
 ### n0145 signals
 
