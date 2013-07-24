@@ -12,11 +12,24 @@ Todo:
 
 From `workarea/SusyNt/subm_n0145`:
 
+### n0145a signals
+
+Fix the missing `cut++` for the susy propagator counter.
+
+    ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -t n0145a -f p1512/simplifiedModel_wC_slep.txt
+Jobs running, [monitoring
+link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*p1512*n0145a/&task=&from=&till=&timerange=lastWeek)
+
 ### n0145 signals
 
-    ./submit.py susy --contTau --nickname gerbaudo --saveTruth --filterOff -f p1512/DirectLightSlepton.txt
-Jobs running, [monitoring
-link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*p1512*n0145/&task=&from=&till=&timerange=lastWeek)
+    ./submit.py susy --contTau --nickname gerbaudo --saveTruth --filterOff -f p1328/simplifiedModel_wC_slep.txt
+    ./submit.py susy --contTau --nickname gerbaudo --saveTruth --filterOff -f p1328/DirectLightSlepton.txt
+    ./submit.py susy --contTau --nickname gerbaudo --saveTruth --filterOff -f p1328/simplifiedModel_wC_noslep.txt
+    ./submit.py susy --contTau --nickname gerbaudo --saveTruth --filterOff -f p1328/simplifiedModel_wA_slep.txt
+    ./submit.py susy --contTau --nickname gerbaudo --saveTruth --filterOff -f p1328/simplifiedModel_wA_WZ.txt
+
+Jobs done, [monitoring
+link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*p1512*n0145/&task=&from=&till=&timerange=lastWeek). Copied to tier3.
 
 
 ## n0144
