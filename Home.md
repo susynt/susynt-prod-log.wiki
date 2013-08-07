@@ -12,6 +12,11 @@ Todo:
 
 From `workarea/SusyNt/subm_n0145`:
 
+### n0145 new WH signals
+
+D3PD samples gradually becoming available. Jobs being submitted, some completed.
+[monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*wA_noslep_notauhad_WH*p1512*n0145/&task=&from=&till=&timerange=lastWeek)
+
 ### n0145a signals
 
 Fix the missing `cut++` for the susy propagator counter.
