@@ -17,6 +17,8 @@ From `workarea/SusyNt/subm_n0145`:
 D3PD samples gradually becoming available. Jobs being submitted, some completed.
 [monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*wA_noslep_notauhad_WH*p1512*n0145/&task=&from=&till=&timerange=lastWeek)
 
+      for X in 177514 177513 177517 ; do ./submit.py susy --saveTruth --filterOff --nickname gerbaudo -t n0145 -f p1512/simplifiedModel_wA_WH_notauhad.txt -p ${X}; done
+
 ### n0145a signals
 
 Fix the missing `cut++` for the susy propagator counter.
