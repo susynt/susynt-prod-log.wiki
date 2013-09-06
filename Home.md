@@ -10,9 +10,16 @@ Todo:
 
 ## n0145
 
-From `workarea/SusyNt/subm_n0145`:
+### n0145 dev tests
+
+Testing with ttbar two code developments: (1) ttbar truth info (2) lowering the min muon pt (6GeV --> 3GeV)
+[monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV.105200*_n0145dev1/&task=&from=&till=&timerange=lastWeek)
+
+      ./submit.py mc --saveTruth --contTau --nickname gerbaudo -f McAtNloJimmy_ttbar.txt -t n0145dev1
 
 ### n0145 new WH signals
+
+From `workarea/SusyNt/subm_n0145`:
 
 D3PD samples gradually becoming available. Jobs being submitted, some completed.
 [monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12*wA_noslep_notauhad_WH*p1512*n0145/&task=&from=&till=&timerange=lastWeek)
