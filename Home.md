@@ -10,6 +10,11 @@ Todo:
 
 ## n0145
 
+### n0145 Meade's sample for Serhan
+
+Run job for `164448`, done and copied to t3.
+[monitorinig link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV.164448.Herwigpp_UEEE3_CTEQ6L1_DG_MeadePoint_M1M2MU_160_250_133.SusyNt.e1721_a188_a171_r3549_p1512_n0145/&task=&from=&till=&timerange=lastWeek)
+
 ### n0145 dev tests
 
 Testing with ttbar two code developments: (1) ttbar truth info (2) lowering the min muon pt (6GeV --> 3GeV)
