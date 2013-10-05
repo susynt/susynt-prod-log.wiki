@@ -10,6 +10,13 @@ Todo:
 
 ## n0145
 
+### n0145 dev tests `etcone20`
+
+Testing with ttbar one more code development: addition of `etcone20`, see changeset for [SusyNtuple](https://svnweb.cern.ch/trac/atlasinst/changeset/339503/Institutes/UCIrvine/SUSYAnalysis/SusyNtuple) and for [SusyCommon](https://svnweb.cern.ch/trac/atlasinst/changeset/339504/Institutes/UCIrvine/SUSYAnalysis/SusyCommon/trunk); 
+[monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV.105200*_n0145dev2/&task=&from=&till=&timerange=lastWeek)
+
+      ./submit.py mc --saveTruth --contTau --nickname gerbaudo -f McAtNloJimmy_ttbar.txt -t n0145dev2
+
 ### n0145 Meade's sample for Serhan
 
 Run job for `164448`, done and copied to t3.
