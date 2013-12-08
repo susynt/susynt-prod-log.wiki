@@ -12,7 +12,7 @@ Todo:
 
 ### n0145 dev tests
 
-Fix ttbar truth (needed for mu close-by jet), now save also b. Resubmit, with [patch]() and with lower min muon pt (6GeV --> 3GeV)
+Fix ttbar truth (needed for mu close-by jet), now save also b. Resubmit, with [patch](https://svnweb.cern.ch/trac/atlasinst/changeset/339758/Institutes/UCIrvine/SUSYAnalysis/SusyNtuple/trunk) and with lower min muon pt (6GeV --> 3GeV)
 [monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV.105200*_n0145dev3/&task=&from=&till=&timerange=lastWeek)
 
       ./submit.py mc --saveTruth --contTau --nickname gerbaudo -f McAtNloJimmy_ttbar.txt -t n0145dev3
