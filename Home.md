@@ -8,6 +8,14 @@ Todo:
 
 # Productions 2013
 
+## n0149
+
+monitoring [data](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.group*n0149/&task=&from=&till=&timerange=lastMonth)
+[mc](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc*n0149/&task=&from=&till=&timerange=lastMonth)
+
+      ./submit.py data --contTau --nickname gerbaudo -t n0149 -f data_to_run.list
+      ./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0149 -f mc12_to_run.list
+
 ## n0145
 
 ### n0145dev4 WZ truth
