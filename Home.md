@@ -8,6 +8,15 @@ Todo:
 
 # Productions 2013
 
+## n0150
+diff [n0150-vs-n0145](https://github.com/gerbaudo/susynt-prod-log/compare/n0145...n0150)
+fixing
+- data all ok within few percent
+- some mc samples have increased stats
+- WenuNp* -> 1076* part missing on disk, but all green, retry 107692, and a few remaining 107*
+- check and fix 126*, 129*, 14*, 16*, 17*, 200*
+- re-submitting missing 17653*.Herwigpp_simplifiedModel
+- some samples appear twice? eg. 126941, 126951...follow up and clean up
 ## n0149
 
 monitoring [data](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.group*n0149/&task=&from=&till=&timerange=lastMonth)
