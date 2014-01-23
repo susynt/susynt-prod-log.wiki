@@ -28,6 +28,14 @@ monitoring [data](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user
 
 ## n0145
 
+### n0145 compressed signal
+
+Samples suggested by Serhan (see email 2013-01-23).
+[monitoring](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV*Herwigpp_UEEE3_CTEQ6L1_sM_wA_slep_C1N2_*n0145/&task=&from=&till=&timerange=lastWeek)
+
+
+      ./submit.py mc --saveTruth --contTau --nickname gerbaudo -f p1512/simplifiedModel_wA_slep_compressed.txt -t n0145
+
 ### n0145dev4 WZ truth
 
 Save truth for WZ
