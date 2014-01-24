@@ -18,6 +18,33 @@ fixing
 - re-submitting missing 17653*.Herwigpp_simplifiedModel
 - some samples appear twice? eg. 126941, 126951...follow up and clean up
 
+__Note to self(1)__: this production `n0150` had some issues related to SLC5 vs. SLC6 nodes.
+One library is now required that is missing on many nodes for SLC5-compat. The library
+is `z`, now required here:
+
+    diff ../prod_n0145/MuonEfficiencyCorrections/cmt/Makefile.RootCore
+    ../prod_n0150/MuonEfficiencyCorrections/cmt/Makefile.RootCore
+    3c3
+    < PACKAGE_LDFLAGS  =
+    ---
+    > PACKAGE_LDFLAGS  = -lz
+
+Steve says he always uses `17.2.9.1` when submitting jobs (which is different from
+the `17.3.4.6` used in `MultiLep/installscripts/install_script.sh`), but only `17.2.10.6`
+is available for `x86_64-slc5-gcc43-opt`, see
+[release status](http://atlas-computing.web.cern.ch/atlas-computing/projects/releases/status/)
+Checked that `17.2.9.1` and `17.2.10.6` use the same version of ROOT (5.30/05).
+The fix was to resubmit the failing jobs with the options below, overriding the
+`--athenaTag=17.2.9.1` that's in `submit.py`:
+
+    for x in [] :
+     retry(x,retryBuild=True, newSite=True , newOpts={'athenaTag':'17.2.10.6','cmtConfig':'x86_64-slc5-gcc43-opt'})
+
+__Note to self(2)__: we actually don't need to setup the whole athena shebang.
+We just need root, which one can set up either
+locally with `localSetupROOT 5.30.06-x86_64-slc5-gcc4.3`
+or on the grid with `prun --rootVer=5.30/06 --cmtConfig=x86_64-slc5-gcc43-opt`.
+Incidentally, `x86_64` seems to be 1.5x faster.
 ## n0149 (aborted)
 
 monitoring [data](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.group*n0149/&task=&from=&till=&timerange=lastMonth)
@@ -56,7 +83,7 @@ Testing with ttbar one more code development: addition of `etcone20`, see change
 [monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV.105200*_n0145dev2/&task=&from=&till=&timerange=lastWeek)
 
       ./submit.py mc --saveTruth --contTau --nickname gerbaudo -f McAtNloJimmy_ttbar.txt -t n0145dev2
-
+http://atlas-computing.web.cern.ch/atlas-computing/projects/releases/status/
 ### n0145 Meade's sample for Serhan
 
 Run job for `164448`, done and copied to t3.
