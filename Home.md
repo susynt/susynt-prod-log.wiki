@@ -63,6 +63,8 @@ Samples suggested by Serhan (see email 2013-01-23).
 
       ./submit.py mc --saveTruth --contTau --nickname gerbaudo -f p1512/simplifiedModel_wA_slep_compressed.txt -t n0145
 
+Done, copied on T3.
+
 ### n0145dev4 WZ truth
 
 Save truth for WZ
