@@ -9,6 +9,16 @@ Todo:
 # Productions 2013
 
 ## n0150
+
+### New samples suggested by Serhan
+
+currently in `latest_ZVmassive_Jan.txt`, need to commit to svn. Monitoring [link ggH](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV.16155*_n0150/&task=&from=&till=&timerange=lastWeek) and [link massiveCB](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV.18358*_n0150/&task=&from=&till=&timerange=lastWeek)
+
+    asetup AtlasProduction,17.2.9.1,slc5,setup,here
+    localSetupPandaClient
+    ./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150 -f latest_ZVmassive_Jan.txt
+
+### General fixing
 diff [n0150-vs-n0145](https://github.com/gerbaudo/susynt-prod-log/compare/n0145...n0150)
 fixing
 - data all ok within few percent
