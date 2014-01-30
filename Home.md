@@ -10,6 +10,17 @@ Todo:
 
 ## n0150
 
+### New samples powheg diboson from Steve
+
+See
+[changeset 349079](https://svnweb.cern.ch/trac/atlasinst/changeset/349079/Institutes/UCIrvine)
+and 
+[changeset 348986](https://svnweb.cern.ch/trac/atlasinst/changeset/348986/Institutes/UCIrvine)
+
+```
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150 -f new_samples_powheg.txt
+```
+
 ### New samples suggested by Serhan
 
 currently in `latest_ZVmassive_Jan.txt`, need to commit to svn. Monitoring [link ggH](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV.1615*_n0150/&task=&from=&till=&timerange=lastWeek) and [link massiveCB](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV.1835*_n0150/&task=&from=&till=&timerange=lastWeek)
