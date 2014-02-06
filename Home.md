@@ -21,7 +21,7 @@ rc compile
 cd ../subm_n0150
 svn update
 ./create_tarball.sh
-./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0151 -f AlpgenPythia_V.txt -p LeptonFilter
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0152 -f AlpgenPythia_V.txt -p LeptonFilter
 ```
 
 ## n0150
