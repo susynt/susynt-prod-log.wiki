@@ -1,6 +1,5 @@
 ##### Table of Contents
 - [Todo](#Todo)
-- [Productions 2013](#Productions 2013)
 - [n0152](#n0152)
 - [n0150](#n0150)
 - [n0149](#n0149)
@@ -39,6 +38,17 @@ svn update
 
 ## n0150
 
+### New samples
+Several new samples, probably needed for WH systematics (see thread "few Q on MC sample n0150")
+
+```sh
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150 -f PowhegPythia_st.txt # single top AF2
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150 -f Sherpa_VV.txt -p 147192 
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150 -f Sherpa_VV.txt -p MassiveCB
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150 -f aMcAtNlo_VV.txt
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150 -f MadGraphPythia_tZ.txt
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150 -f AcerMCPythia_McAtNloJimmy_singleTop.txt -p 110101
+```
 ### New samples powheg diboson from Steve
 
 See
