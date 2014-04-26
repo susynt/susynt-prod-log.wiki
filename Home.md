@@ -38,6 +38,14 @@ svn update
 
 ## n0150
 
+
+### ttbar with parent pdg
+For Daniel's study
+
+```sh
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150dev1 -f ttbar.txt
+```
+
 ### New samples
 Several new samples, probably needed for WH systematics (see thread "few Q on MC sample n0150")
 
