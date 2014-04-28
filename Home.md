@@ -38,7 +38,15 @@ svn update
 
 ## n0150
 
+### low-pt heavy flavor
+```sh
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150 -f Pythia_HFQCD_lowpt.txt
 
+$ cat Pythia_HFQCD_lowpt.txt # no xsec in ami?
+mc12_8TeV.129134.Pythia8B_AU2_CTEQ6L1_bbTomu15.merge.NTUP_SUSY.e1493_s1499_s1504_r3658_r3549_p1512/     4998088
+mc12_8TeV.129135.Pythia8B_AU2_CTEQ6L1_bbToe15.merge.NTUP_SUSY.e1493_s1499_s1504_r3658_r3549_p1512/      4999692
+mc12_8TeV.129138.Pythia8B_AU2_CTEQ6L1_bbTomu10mu10.merge.NTUP_SUSY.e1493_s1499_s1504_r3658_r3549_p1512/ 4998590
+```
 ### ttbar with parent pdg
 For Daniel's study
 
