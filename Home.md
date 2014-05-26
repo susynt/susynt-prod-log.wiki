@@ -25,10 +25,10 @@
 
 Processing all samples with a number of improvements and bugfixes.
 Now using
-[https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-11](SusyNtuple-00-01-11),
-[https://github.com/gerbaudo/SusyCommon/releases/tag/SusyCommon-00-01-06](SusyCommon-00-01-06),
-[https://svnweb.cern.ch/trac/atlasphys/browser/Physics/SUSY/Analyses/WeakProduction/MultiLep/tags/MultiLep-01-06-08](MultiLep-01-06-08),
-[https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-03-21](SUSYTools-00-03-21)
+[SusyNtuple-00-01-11](https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-11),
+[SusyCommon-00-01-06](https://github.com/gerbaudo/SusyCommon/releases/tag/SusyCommon-00-01-06),
+[MultiLep-01-06-08](https://svnweb.cern.ch/trac/atlasphys/browser/Physics/SUSY/Analyses/WeakProduction/MultiLep/tags/MultiLep-01-06-08),
+[SUSYTools-00-03-21](https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-03-21)
 
 ```
 # running from lxplus:~gerbaudo/work/public/susy/n0154
