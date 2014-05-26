@@ -1,5 +1,6 @@
 ##### Table of Contents
 - [Todo](#Todo)
+- [n0154](#n0154)
 - [n0152](#n0152)
 - [n0150](#n0150)
 - [n0149](#n0149)
@@ -17,6 +18,24 @@
 - add summary table
 - in the per-production page, add link to dash-db monitoring [done]
 - commit to repo file with counts, so that we get diffs for free [done]
+
+# Productions 2013
+
+## n0154
+
+Processing all samples with a number of improvements and bugfixes.
+Now using
+[https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-11](SusyNtuple-00-01-11),
+[https://github.com/gerbaudo/SusyCommon/releases/tag/SusyCommon-00-01-06](SusyCommon-00-01-06),
+[https://svnweb.cern.ch/trac/atlasphys/browser/Physics/SUSY/Analyses/WeakProduction/MultiLep/tags/MultiLep-01-06-08](MultiLep-01-06-08),
+[https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-03-21](SUSYTools-00-03-21)
+
+```
+# running from lxplus:~gerbaudo/work/public/susy/n0154
+./submit.py data --contTau --filterTrig --nickname gerbaudo -t n0154 -f data12_Egamma.txt data12_Muons.txt
+./submit.py mc --saveTruth --contTau --filterTrig --nickname gerbaudo -t n0154 -f Herwig_VV.txt # test mc
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0154 -f AcerMCPythia_McAtNloJimmy_singleTop.txt AlpgenPythia_V.txt MadGraphPythia_VVV.txt MadGraphPythia_tZ.txt MadGraphPythia_ttbarV.txt PowhegPythia_VV.txt PowhegPythia_ttbar.txt Sherpa_VV.txt Sherpa_VVV.txt
+```
 
 # Productions 2013
 
