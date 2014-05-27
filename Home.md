@@ -39,6 +39,12 @@ Monitoring links:
 ./submit.py data --contTau --filterTrig --nickname gerbaudo -t n0154 -f data12_Egamma.txt data12_Muons.txt
 ./submit.py mc --saveTruth --contTau --filterTrig --nickname gerbaudo -t n0154 -f Herwig_VV.txt # test mc
 ./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0154 -f AcerMCPythia_McAtNloJimmy_singleTop.txt AlpgenPythia_V.txt MadGraphPythia_VVV.txt MadGraphPythia_tZ.txt MadGraphPythia_ttbarV.txt PowhegPythia_VV.txt PowhegPythia_ttbar.txt Sherpa_VV.txt Sherpa_VVV.txt
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0154 -f McAtNloJimmy_ttbar.txt
+./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0154 -f Pythia_H125.txt
+```
+
+```
+./submit.py mc --saveTruth --filterOff --contTau --nickname gerbaudo -t n0154 -f p1512/pMSSM_DGnoSL_TB10_2L.txt  p1512/simplifiedModel_wA_WH_notauhad.txt
 ```
 
 # Productions 2013
