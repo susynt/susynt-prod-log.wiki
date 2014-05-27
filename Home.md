@@ -21,31 +21,6 @@
 
 # Productions 2014
 
-## n0154
-
-Processing all samples with a number of improvements and bugfixes.
-Now using
-[SusyNtuple-00-01-11](https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-11),
-[SusyCommon-00-01-06](https://github.com/gerbaudo/SusyCommon/releases/tag/SusyCommon-00-01-06),
-[MultiLep-01-06-08](https://svnweb.cern.ch/trac/atlasphys/browser/Physics/SUSY/Analyses/WeakProduction/MultiLep/tags/MultiLep-01-06-08),
-[SUSYTools-00-03-21](https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-03-21)
-
-Monitoring links:
-[data](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&sorting%5B%5D=2&sorting%5B%5D=asc&activemenu=2&pattern=user.gerbaudo.group*n0154*&task=&from=&till=&timerange=lastMonth),
-[simulation](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&sorting%5B%5D=2&sorting%5B%5D=asc&activemenu=2&pattern=user.gerbaudo.mc*n0154*&task=&from=&till=&timerange=lastMonth)
-
-```
-# running from lxplus:~gerbaudo/work/public/susy/n0154
-./submit.py data --contTau --filterTrig --nickname gerbaudo -t n0154 -f data12_Egamma.txt data12_Muons.txt
-./submit.py mc --saveTruth --contTau --filterTrig --nickname gerbaudo -t n0154 -f Herwig_VV.txt # test mc
-./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0154 -f AcerMCPythia_McAtNloJimmy_singleTop.txt AlpgenPythia_V.txt MadGraphPythia_VVV.txt MadGraphPythia_tZ.txt MadGraphPythia_ttbarV.txt PowhegPythia_VV.txt PowhegPythia_ttbar.txt Sherpa_VV.txt Sherpa_VVV.txt
-./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0154 -f McAtNloJimmy_ttbar.txt
-./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0154 -f Pythia_H125.txt
-```
-
-```
-./submit.py mc --saveTruth --filterOff --contTau --nickname gerbaudo -t n0154 -f p1512/pMSSM_DGnoSL_TB10_2L.txt  p1512/simplifiedModel_wA_WH_notauhad.txt
-```
 
 # Productions 2013
 
