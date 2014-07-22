@@ -45,6 +45,7 @@ svn update
 ### simplifiedModel lepW
 
 samples needed by Danny for the razor studies
+[Monitoring link](https://dashb-atlas-task.cern.ch/templates/task-analysis/#user=DavideGerbaudo&refresh=0&table=Mains&p=1&records=200&activemenu=1&pattern=user.gerbaudo.mc12_8TeV.164*_n0150/&task=&from=&till=&timerange=lastWeek)
 ```
 mc12_8TeV.16437[456789].Herwigpp_UEEE3_CTEQ6L1_simplifiedModel_wC_noslep_lepW_1.merge.NTUP_SUSY.e1461*_p1512/
 ./submit.py mc --saveTruth --filterOff --contTau --nickname gerbaudo -t n0150 -f p1512/simplifiedModel_wC_noslep_forDanny.txt
