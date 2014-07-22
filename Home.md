@@ -42,6 +42,14 @@ svn update
 
 ## n0150
 
+### simplifiedModel lepW
+
+samples needed by Danny for the razor studies
+```
+mc12_8TeV.16437[456789].Herwigpp_UEEE3_CTEQ6L1_simplifiedModel_wC_noslep_lepW_1.merge.NTUP_SUSY.e1461*_p1512/
+./submit.py mc --saveTruth --filterOff --contTau --nickname gerbaudo -t n0150 -f p1512/simplifiedModel_wC_noslep_forDanny.txt
+```
+
 ### low-pt heavy flavor
 ```sh
 ./submit.py mc --saveTruth --contTau --nickname gerbaudo -t n0150 -f Pythia_HFQCD_lowpt.txt
