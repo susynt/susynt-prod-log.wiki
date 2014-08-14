@@ -1,7 +1,7 @@
 ##### Table of Contents
 
 | Production  | Status | Description |
-| ------------- | ------------- |
+| ----------- | ------ | ----------- |
 | n0155  | submitted  | single lep trig for HLFV |
 | n0154  | mostly done  | several changes, incl. fixes muon, JES,  |
 | n0153  | done | Fix sherpa WW b-veto |
