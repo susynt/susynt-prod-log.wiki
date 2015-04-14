@@ -39,7 +39,7 @@
 [st02]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-03-23
 [st01]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-03-21
 
-[sn05]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-02-01
+[sn06]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-02-01
 [sn05]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-02-00
 [sn05]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-15
 [sn04]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-14
@@ -47,7 +47,7 @@
 [sn02]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-13
 [sn01]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-11
 
-[sc05]: https://github.com/gerbaudo/SusyCommon/releases/tag/SusyCommon-00-02-01
+[sc06]: https://github.com/gerbaudo/SusyCommon/releases/tag/SusyCommon-00-02-01
 [sc05]: https://github.com/gerbaudo/SusyCommon/releases/tag/SusyCommon-00-02-00
 [sc04]: https://github.com/gerbaudo/SusyCommon/releases/tag/SusyCommon-00-01-10
 [sc03]: https://github.com/gerbaudo/SusyCommon/releases/tag/SusyCommon-00-01-09
