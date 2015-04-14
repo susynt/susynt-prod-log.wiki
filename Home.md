@@ -39,8 +39,8 @@
 [st02]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-03-23
 [st01]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-03-21
 
-[sn06]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-02-01
-[sn05]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-02-00
+[sn07]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-02-01
+[sn06]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-02-00
 [sn05]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-15
 [sn04]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-14
 [sn03]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-11-01
