@@ -2,7 +2,7 @@
 
 | Production  | SUSYTools | SusyCommon | SusyNtuple | Status | Description |
 | ----------- | ------    | ------     | ------     | ------ | ----------- |
-| [n0206pup](n0206pup) | [06-00-10][st07] | [00-02-05][sc10] | 00-02-05][sn11] | done | implement pileup reweighting
+| [n0206pup](n0206pup) | [06-00-10][st07] | [00-02-05][sc10] | [00-02-05][sn11] | done | implement pileup reweighting
 | [n0206](n0206) | [06-00-10][st07] | [00-02-04][sc09] | [00-02-04][sn10] | done | first move to mc15/rel20 (no pileup reweight)
 | [n0205](n0205) | [05-00-29][st06] | [00-02-03][sc08] | [00-02-03][sn09] | running  | additions and fixes in both [Common][2] and [Ntuple][3] |
 | [n0204](n0204) | [05-00-25][st05] | [00-02-02][sc07] | [00-02-02][sn08] | done  | fix norm |
