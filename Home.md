@@ -2,10 +2,10 @@
 
 | Production  | Release | SUSYTools | SusyCommon | SusyNtuple | Status | Description |
 | ----------- | ------  |------    | ------     | ------     | ------ | ----------- |
-| [n0209](n0209) | AnalysisBase,2.3.19 | [06-00-16][st09] | [00-02-07][sc12] | [00-02-07][sn13] | Zee running | First prod. for SUSY2 |
-| [n0208](n0208) | AnalysisBase,2.3.18 | [06-00-15][st08] | [00-02-06][sc11] | [00-02-06][sn12] | done | update SUSYTools, Release
-| [n0206pup](n0206pup) | AnalysisBase,2.3.14 |[06-00-10][st07] | [00-02-05][sc10] | [00-02-05][sn11] | done | implement pileup reweighting
-| [n0206](n0206) | AnalysisBase,2.3.14 | [06-00-10][st07] | [00-02-04][sc09] | [00-02-04][sn10] | done | first move to mc15/rel20 (no pileup reweight)
+| [n0209](n0209) | AnalysisBase,2.3.19 | [00-06-16][st09] | [00-02-07][sc12] | [00-02-07][sn13] | Zee running | First prod. for SUSY2 |
+| [n0208](n0208) | AnalysisBase,2.3.18 | [00-06-15][st08] | [00-02-06][sc11] | [00-02-06][sn12] | done | update SUSYTools, Release
+| [n0206pup](n0206pup) | AnalysisBase,2.3.14 |[00-06-10][st07] | [00-02-05][sc10] | [00-02-05][sn11] | done | implement pileup reweighting
+| [n0206](n0206) | AnalysisBase,2.3.14 | [00-06-10][st07] | [00-02-04][sc09] | [00-02-04][sn10] | done | first move to mc15/rel20 (no pileup reweight)
 | [n0205](n0205) | obs. | [05-00-29][st06] | [00-02-03][sc08] | [00-02-03][sn09] | running  | additions and fixes in both [Common][2] and [Ntuple][3] |
 | [n0204](n0204) | obs. |[05-00-25][st05] | [00-02-02][sc07] | [00-02-02][sn08] | done  | fix norm |
 | [n0203](n0203) | obs. |[05-00-23][st04] | [00-02-01][sc06] | [00-02-01][sn07] | done  | Danny |
