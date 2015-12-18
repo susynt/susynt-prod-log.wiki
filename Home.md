@@ -2,6 +2,7 @@
 
 | Production  | Release | SUSYTools | SusyCommon | SusyNtuple | Status | Description |
 | ----------- | ------  |------    | ------     | ------     | ------ | ----------- |
+| [n0218](n0218) | AnalysisSUSY,2.3.38b | [00-07-17][st10] | [00-02-13][sc13] | [00-04-01][sn14] | running | EOYE recomm. |
 | [n0209](n0209) | AnalysisBase,2.3.19 | [00-06-16][st09] | [00-02-07][sc12] | [00-02-07][sn13] | Zee running | First prod. for SUSY2 |
 | [n0208](n0208) | AnalysisBase,2.3.18 | [00-06-15][st08] | [00-02-06][sc11] | [00-02-06][sn12] | done | update SUSYTools, Release
 | [n0206pup](n0206pup) | AnalysisBase,2.3.14 |[00-06-10][st07] | [00-02-05][sc10] | [00-02-05][sn11] | done | implement pileup reweighting
@@ -42,6 +43,10 @@
 [2]: https://github.com/gerbaudo/SusyCommon/compare/SusyCommon-00-02-02...SusyCommon-00-02-03 "full diff"
 [3]: https://github.com/gerbaudo/SusyNtuple/compare/SusyNtuple-00-02-02...SusyNtuple-00-02-03 "full diff"
 
+[n0218]: https://github.com/susynt/susynt-write/releases/tag/n0218
+[n0209]: https://github.com/susynt/susynt-write/releases/tag/n0209
+
+[st10]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-07-17
 [st09]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-06-16
 [st08]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-06-15
 [st07]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-06-10
@@ -52,6 +57,7 @@
 [st02]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-03-23
 [st01]: https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/tags/SUSYTools-00-03-21
 
+[sn14]: https://github.com/susynt/SusyNtuple/releases/tag/SusyNtuple-00-04-01
 [sn13]: https://github.com/susynt/SusyNtuple/releases/tag/SusyNtuple-00-02-07
 [sn12]: https://github.com/susynt/SusyNtuple/releases/tag/SusyNtuple-00-02-06
 [sn11]: https://github.com/susynt/SusyNtuple/releases/tag/SusyNtuple-00-02-05
@@ -66,6 +72,7 @@
 [sn02]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-13
 [sn01]: https://github.com/gerbaudo/SusyNtuple/releases/tag/SusyNtuple-00-01-11
 
+[sc13]: https://github.com/susynt/SusyCommon/releases/tag/SusyCommon-00-02-13
 [sc12]: https://github.com/susynt/SusyCommon/releases/tag/SusyCommon-00-02-07
 [sc11]: https://github.com/susynt/SusyCommon/releases/tag/SusyCommon-00-02-06
 [sc10]: https://github.com/susynt/SusyCommon/releases/tag/SusyCommon-00-02-05
